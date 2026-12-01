@@ -1,5 +1,6 @@
 package io.github.hosseinkarami_dev.near.rpc.models
 
+import kotlin.ULong
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
@@ -30,6 +31,13 @@ public data class RuntimeConfigView(
   @SerialName("external_calls_config")
   public val externalCallsConfig:
       ExternalCallsConfigView? = ExternalCallsConfigView(chunkComputeShare = listOf(0, 1), chunkStorageProofShare = listOf(0, 1), chunkTransactionsSizeShare = listOf(0, 1), maxCallRecordedSize = 0.toUInt(), maxCallSize = 0.toULong(), maxCallsPerChunk = 0.toULong()),
+  /**
+   *  * Maximum cold contract code bytes admitted for compilation per chunk.
+   *  * Minimum: 0.0
+   *  * Format: uint64
+   */
+  @SerialName("max_cold_contract_bytes_per_chunk")
+  public val maxColdContractBytesPerChunk: ULong? = 0.toULong(),
   /**
    *  * Minimum price at which the gas attached to a receipt is purchased. The price at which it is
    * burned might be lower, in which case the difference is refunded after execution.
