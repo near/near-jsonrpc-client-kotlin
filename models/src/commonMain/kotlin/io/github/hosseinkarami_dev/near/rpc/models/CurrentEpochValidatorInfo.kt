@@ -40,12 +40,6 @@ public data class CurrentEpochValidatorInfo(
   @SerialName("num_expected_endorsements")
   public val numExpectedEndorsements: ULong? = 0.toULong(),
   /**
-   *  * Number of chunks this validator was expected to validate and endorse in each shard.
-   * Each entry in the array corresponds to the shard in the `shards_endorsed` array.
-   */
-  @SerialName("num_expected_endorsements_per_shard")
-  public val numExpectedEndorsementsPerShard: List<ULong>? = listOf(),
-  /**
    *  * Minimum: 0.0
    *  * Format: uint64
    */
@@ -65,8 +59,6 @@ public data class CurrentEpochValidatorInfo(
    */
   @SerialName("num_produced_endorsements")
   public val numProducedEndorsements: ULong? = 0.toULong(),
-  @SerialName("num_produced_endorsements_per_shard")
-  public val numProducedEndorsementsPerShard: List<ULong>? = listOf(),
   @SerialName("public_key")
   public val publicKey: PublicKey,
   /**
@@ -74,11 +66,6 @@ public data class CurrentEpochValidatorInfo(
    */
   @SerialName("shards")
   public val shards: List<ShardId>,
-  /**
-   *  * Shards this validator is assigned to as chunk validator in the current epoch.
-   */
-  @SerialName("shards_endorsed")
-  public val shardsEndorsed: List<ShardId>? = listOf(),
   @SerialName("stake")
   public val stake: NearToken,
 )

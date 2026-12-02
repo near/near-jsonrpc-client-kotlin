@@ -13,6 +13,12 @@ import kotlinx.serialization.Serializable
 @Serializable
 public data class RpcValidatorResponse(
   /**
+   *  * Chunk endorsements of each shard so far in the current epoch, summed over the shard's
+   * chunk validators, in shard id order. Empty for a finished epoch.
+   */
+  @SerialName("chunk_endorsements_per_shard")
+  public val chunkEndorsementsPerShard: List<ShardChunkEndorsementsView>? = listOf(),
+  /**
    *  * Fishermen for the current epoch
    */
   @SerialName("current_fishermen")

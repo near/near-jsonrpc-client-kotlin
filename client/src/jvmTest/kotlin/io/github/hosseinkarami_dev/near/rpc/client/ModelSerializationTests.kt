@@ -5018,6 +5018,22 @@ class ModelSerializationTests {
     }
 
     @Test
+    fun testShardChunkEndorsementsViewEncodeDecode() {
+        val data = loadMockJson("ShardChunkEndorsementsView.json")
+        assertNotNull(data, "Mock file ShardChunkEndorsementsView.json does not exist!")
+
+        try {
+            val decoded = json.decodeFromString(io.github.hosseinkarami_dev.near.rpc.models.ShardChunkEndorsementsView.serializer(), data)
+            val encoded = json.encodeToString(io.github.hosseinkarami_dev.near.rpc.models.ShardChunkEndorsementsView.serializer(), decoded)
+            val decoded2 = json.decodeFromString(io.github.hosseinkarami_dev.near.rpc.models.ShardChunkEndorsementsView.serializer(), encoded)
+            assertEquals(decoded, decoded2)
+        } catch (e: Exception) {
+            e.printStackTrace()
+            fail("Serialization test failed for ShardChunkEndorsementsView: ${e.message}")
+        }
+    }
+
+    @Test
     fun testShardIdEncodeDecode() {
         val data = loadMockJson("ShardId.json")
         assertNotNull(data, "Mock file ShardId.json does not exist!")
