@@ -3354,6 +3354,22 @@ class ModelSerializationTests {
     }
 
     @Test
+    fun testMlDsa65PublicKeyHandleEncodeDecode() {
+        val data = loadMockJson("MlDsa65PublicKeyHandle.json")
+        assertNotNull(data, "Mock file MlDsa65PublicKeyHandle.json does not exist!")
+
+        try {
+            val decoded = json.decodeFromString(io.github.hosseinkarami_dev.near.rpc.models.MlDsa65PublicKeyHandle.serializer(), data)
+            val encoded = json.encodeToString(io.github.hosseinkarami_dev.near.rpc.models.MlDsa65PublicKeyHandle.serializer(), decoded)
+            val decoded2 = json.decodeFromString(io.github.hosseinkarami_dev.near.rpc.models.MlDsa65PublicKeyHandle.serializer(), encoded)
+            assertEquals(decoded, decoded2)
+        } catch (e: Exception) {
+            e.printStackTrace()
+            fail("Serialization test failed for MlDsa65PublicKeyHandle: ${e.message}")
+        }
+    }
+
+    @Test
     fun testMutableConfigValueEncodeDecode() {
         val data = loadMockJson("MutableConfigValue.json")
         assertNotNull(data, "Mock file MutableConfigValue.json does not exist!")
@@ -3558,6 +3574,22 @@ class ModelSerializationTests {
         } catch (e: Exception) {
             e.printStackTrace()
             fail("Serialization test failed for PublicKeyHandle: ${e.message}")
+        }
+    }
+
+    @Test
+    fun testPublicKeyOrHandleEncodeDecode() {
+        val data = loadMockJson("PublicKeyOrHandle.json")
+        assertNotNull(data, "Mock file PublicKeyOrHandle.json does not exist!")
+
+        try {
+            val decoded = json.decodeFromString(io.github.hosseinkarami_dev.near.rpc.models.PublicKeyOrHandle.serializer(), data)
+            val encoded = json.encodeToString(io.github.hosseinkarami_dev.near.rpc.models.PublicKeyOrHandle.serializer(), decoded)
+            val decoded2 = json.decodeFromString(io.github.hosseinkarami_dev.near.rpc.models.PublicKeyOrHandle.serializer(), encoded)
+            assertEquals(decoded, decoded2)
+        } catch (e: Exception) {
+            e.printStackTrace()
+            fail("Serialization test failed for PublicKeyOrHandle: ${e.message}")
         }
     }
 
@@ -5798,6 +5830,22 @@ class ModelSerializationTests {
         } catch (e: Exception) {
             e.printStackTrace()
             fail("Serialization test failed for ValidatorStakeViewV1: ${e.message}")
+        }
+    }
+
+    @Test
+    fun testValidatorStakeViewV2EncodeDecode() {
+        val data = loadMockJson("ValidatorStakeViewV2.json")
+        assertNotNull(data, "Mock file ValidatorStakeViewV2.json does not exist!")
+
+        try {
+            val decoded = json.decodeFromString(io.github.hosseinkarami_dev.near.rpc.models.ValidatorStakeViewV2.serializer(), data)
+            val encoded = json.encodeToString(io.github.hosseinkarami_dev.near.rpc.models.ValidatorStakeViewV2.serializer(), decoded)
+            val decoded2 = json.decodeFromString(io.github.hosseinkarami_dev.near.rpc.models.ValidatorStakeViewV2.serializer(), encoded)
+            assertEquals(decoded, decoded2)
+        } catch (e: Exception) {
+            e.printStackTrace()
+            fail("Serialization test failed for ValidatorStakeViewV2: ${e.message}")
         }
     }
 

@@ -13,7 +13,7 @@ public sealed class RpcViewAccessKeyRequest {
     @SerialName("account_id")
     public val accountId: AccountId,
     @SerialName("public_key")
-    public val publicKey: PublicKey,
+    public val publicKey: PublicKeyOrHandle,
   ) : RpcViewAccessKeyRequest()
 
   @Serializable
@@ -23,7 +23,7 @@ public sealed class RpcViewAccessKeyRequest {
     @SerialName("account_id")
     public val accountId: AccountId,
     @SerialName("public_key")
-    public val publicKey: PublicKey,
+    public val publicKey: PublicKeyOrHandle,
   ) : RpcViewAccessKeyRequest()
 
   @Serializable
@@ -33,6 +33,6 @@ public sealed class RpcViewAccessKeyRequest {
     @SerialName("account_id")
     public val accountId: AccountId,
     @SerialName("public_key")
-    public val publicKey: PublicKey,
+    public val publicKey: PublicKeyOrHandle,
   ) : RpcViewAccessKeyRequest()
 }
