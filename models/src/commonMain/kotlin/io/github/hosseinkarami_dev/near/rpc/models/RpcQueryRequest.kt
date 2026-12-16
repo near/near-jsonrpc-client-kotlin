@@ -95,7 +95,7 @@ public sealed class RpcQueryRequest {
     @SerialName("account_id")
     public val accountId: AccountId,
     @SerialName("public_key")
-    public val publicKey: PublicKey,
+    public val publicKey: PublicKeyOrHandle,
     /**
      *  * Possible values: view_access_key
      */
@@ -150,7 +150,7 @@ public sealed class RpcQueryRequest {
     @SerialName("account_id")
     public val accountId: AccountId,
     @SerialName("public_key")
-    public val publicKey: PublicKey,
+    public val publicKey: PublicKeyOrHandle,
     /**
      *  * Possible values: view_gas_key_nonces
      */
@@ -328,7 +328,7 @@ public sealed class RpcQueryRequest {
     @SerialName("account_id")
     public val accountId: AccountId,
     @SerialName("public_key")
-    public val publicKey: PublicKey,
+    public val publicKey: PublicKeyOrHandle,
     /**
      *  * Possible values: view_access_key
      */
@@ -383,7 +383,7 @@ public sealed class RpcQueryRequest {
     @SerialName("account_id")
     public val accountId: AccountId,
     @SerialName("public_key")
-    public val publicKey: PublicKey,
+    public val publicKey: PublicKeyOrHandle,
     /**
      *  * Possible values: view_gas_key_nonces
      */
@@ -561,7 +561,7 @@ public sealed class RpcQueryRequest {
     @SerialName("account_id")
     public val accountId: AccountId,
     @SerialName("public_key")
-    public val publicKey: PublicKey,
+    public val publicKey: PublicKeyOrHandle,
     /**
      *  * Possible values: view_access_key
      */
@@ -616,7 +616,7 @@ public sealed class RpcQueryRequest {
     @SerialName("account_id")
     public val accountId: AccountId,
     @SerialName("public_key")
-    public val publicKey: PublicKey,
+    public val publicKey: PublicKeyOrHandle,
     /**
      *  * Possible values: view_gas_key_nonces
      */

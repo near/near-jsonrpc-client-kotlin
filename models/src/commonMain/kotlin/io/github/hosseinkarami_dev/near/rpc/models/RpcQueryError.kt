@@ -337,7 +337,7 @@ public sealed class RpcQueryError {
       @SerialName("block_height")
       public val blockHeight: ULong,
       @SerialName("public_key")
-      public val publicKey: PublicKey,
+      public val publicKey: PublicKeyOrHandle,
     )
 
     /**
@@ -371,7 +371,7 @@ public sealed class RpcQueryError {
       @SerialName("block_height")
       public val blockHeight: ULong,
       @SerialName("public_key")
-      public val publicKey: PublicKey,
+      public val publicKey: PublicKeyOrHandle,
     )
 
     /**
