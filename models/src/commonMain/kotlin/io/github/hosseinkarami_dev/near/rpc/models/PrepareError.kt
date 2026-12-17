@@ -176,4 +176,20 @@ public sealed class PrepareError {
   @Serializable
   @SerialName("TooManyGlobals")
   public data object TooManyGlobals : PrepareError()
+
+  /**
+   *  * Contract declares too many entries across all wasm element segments.
+   *  * Possible values: TooManyElementSegmentEntries
+   */
+  @Serializable
+  @SerialName("TooManyElementSegmentEntries")
+  public data object TooManyElementSegmentEntries : PrepareError()
+
+  /**
+   *  * Contract declares too many wasm element segments.
+   *  * Possible values: TooManyElementSegments
+   */
+  @Serializable
+  @SerialName("TooManyElementSegments")
+  public data object TooManyElementSegments : PrepareError()
 }
